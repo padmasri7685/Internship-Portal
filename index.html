@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f4">
+    <meta name="description" content="Find thoughtful, early-career internships with teams that help you grow.">
+    <title>Internship Portal — Find your next beginning</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#opportunities">Skip to opportunities</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/" aria-label="FirstStep home">
+          <span class="brand-mark" aria-hidden="true">f.</span>
+          <span>firststep<span class="brand-dot">.</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a class="nav-link active" href="#opportunities">Explore roles</a>
+          <a class="nav-link" href="#how-it-works">How it works</a>
+        </nav>
+        <a class="header-cta" href="#opportunities">Find your fit <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> A better start, starts here</p>
+            <h1 id="hero-title">Your next big thing<br>starts <span>somewhere.</span></h1>
+            <p class="hero-description">Find internships where you can do meaningful work, learn from good people, and grow into what’s next.</p>
+            <a class="hero-link" href="#opportunities">Explore open internships <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="sun-disc"></div>
+            <div class="art-card art-card-main">
+              <span class="art-sparkle">✳</span>
+              <span class="art-label">A little experience<br>goes a long way.</span>
+              <span class="art-lines"></span>
+            </div>
+            <div class="art-card art-card-note">
+              <span class="note-icon">↗</span>
+              <span>Make room<br>to grow.</span>
+            </div>
+            <span class="art-star star-one">✳</span>
+            <span class="art-star star-two">✦</span>
+            <div class="art-ground"></div>
+          </div>
+          <div class="hero-footnote"><span>01</span> Curated opportunities, real growth</div>
+        </div>
+      </section>
+
+      <section class="opportunities section-wrap" id="opportunities" aria-labelledby="opportunities-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot"></span> The good stuff</p>
+            <h2 id="opportunities-title">Find your <span>first step.</span></h2>
+          </div>
+          <p class="section-aside">Good work. Good people.<br>A place to figure things out.</p>
+        </div>
+
+        <form class="search-panel" id="filter-form" role="search">
+          <label class="search-field" for="search-input">
+            <span class="field-icon" aria-hidden="true">⌕</span>
+            <span class="sr-only">Search opportunities</span>
+            <input id="search-input" name="q" type="search" maxlength="120" placeholder="Role, company, or keyword">
+          </label>
+          <label class="select-field" for="category-filter">
+            <span class="field-icon category-icon" aria-hidden="true">▦</span>
+            <span class="sr-only">Filter by category</span>
+            <select id="category-filter" name="category">
+              <option value="">All categories</option>
+            </select>
+          </label>
+          <label class="select-field" for="location-filter">
+            <span class="field-icon pin-icon" aria-hidden="true">⌖</span>
+            <span class="sr-only">Filter by location</span>
+            <select id="location-filter" name="location">
+              <option value="">All locations</option>
+            </select>
+          </label>
+          <button class="search-button" type="submit">Find roles <span aria-hidden="true">↗</span></button>
+        </form>
+
+        <div class="results-bar">
+          <p id="results-summary" aria-live="polite">Finding thoughtful opportunities…</p>
+          <button class="clear-filters" id="clear-filters" type="button">Clear filters <span aria-hidden="true">×</span></button>
+        </div>
+
+        <div class="listing-status" id="loading-state" role="status">
+          <span class="spinner" aria-hidden="true"></span>
+          <span>Finding your next opportunity…</span>
+        </div>
+        <div class="listing-status error-state" id="error-state" role="alert" hidden>
+          <p>We couldn’t load the internships just now.</p>
+          <button class="text-button" id="retry-button" type="button">Try again</button>
+        </div>
+        <div class="listing-status empty-state" id="empty-state" hidden>
+          <span class="empty-sparkle" aria-hidden="true">✳</span>
+          <h3>No matches just yet.</h3>
+          <p>Try a different search or clear a filter to see more opportunities.</p>
+        </div>
+        <div class="internship-grid" id="internship-list" aria-live="polite"></div>
+        <nav class="pagination" id="pagination" aria-label="Internship results pages" hidden>
+          <button id="previous-page" type="button" aria-label="Previous page">← <span>Previous</span></button>
+          <span id="page-indicator"></span>
+          <button id="next-page" type="button" aria-label="Next page"><span>Next</span> →</button>
+        </nav>
+      </section>
+
+      <section class="how-section" id="how-it-works" aria-labelledby="how-title">
+        <div class="how-inner">
+          <div class="how-intro">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> Keep it simple</p>
+            <h2 id="how-title">A good start<br>is <span>closer than<br>you think.</span></h2>
+            <p>Less noise, more possibility. Here’s how to get moving.</p>
+          </div>
+          <div class="steps">
+            <article class="step">
+              <span class="step-number">01</span>
+              <div><h3>Find what feels right</h3><p>Browse real roles from teams ready to help you learn and contribute.</p></div>
+              <span class="step-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="step">
+              <span class="step-number">02</span>
+              <div><h3>Put your hand up</h3><p>Share a little about yourself using our simple, no-fuss application.</p></div>
+              <span class="step-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="step">
+              <span class="step-number">03</span>
+              <div><h3>Make your next move</h3><p>Take what you learn, meet good people, and see where it leads.</p></div>
+              <span class="step-arrow" aria-hidden="true">↗</span>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="/" aria-label="FirstStep home"><span class="brand-mark" aria-hidden="true">f.</span><span>firststep<span class="brand-dot">.</span></span></a>
+      <p>A little experience. A lot of possibility.</p>
+      <span class="footer-copy">© <span id="current-year"></span> FirstStep</span>
+    </footer>
+
+    <dialog class="application-dialog" id="application-dialog" aria-labelledby="application-title">
+      <div class="dialog-heading">
+        <div><p class="eyebrow"><span class="eyebrow-dot"></span> Your next step</p><h2 id="application-title">Make it <span>yours.</span></h2></div>
+        <button class="dialog-close" id="close-dialog" type="button" aria-label="Close application form">×</button>
+      </div>
+      <p class="dialog-role" id="dialog-role"></p>
+      <form id="application-form" novalidate>
+        <input type="hidden" name="internshipId" id="application-internship-id">
+        <label class="form-field" for="applicant-name">Your name <span aria-hidden="true">*</span>
+          <input id="applicant-name" name="name" autocomplete="name" maxlength="100" required>
+          <small class="field-error" id="name-error"></small>
+        </label>
+        <div class="form-row">
+          <label class="form-field" for="applicant-email">Email address <span aria-hidden="true">*</span>
+            <input id="applicant-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+            <small class="field-error" id="email-error"></small>
+          </label>
+          <label class="form-field" for="applicant-phone">Phone number <span aria-hidden="true">*</span>
+            <input id="applicant-phone" name="phone" type="tel" autocomplete="tel" maxlength="20" required>
+            <small class="field-error" id="phone-error"></small>
+          </label>
+        </div>
+        <label class="form-field" for="cover-letter">A little about you <span aria-hidden="true">*</span>
+          <textarea id="cover-letter" name="coverLetter" rows="4" maxlength="2000" placeholder="What are you excited to learn or bring to this role?" required></textarea>
+          <span class="character-count"><span id="letter-count">0</span>/2000</span>
+          <small class="field-error" id="coverLetter-error"></small>
+        </label>
+        <p class="form-privacy">Your details are only shared with the team offering this internship.</p>
+        <p class="form-message" id="application-message" role="status" hidden></p>
+        <button class="submit-button" id="application-submit" type="submit">Send application <span aria-hidden="true">↗</span></button>
+      </form>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>
