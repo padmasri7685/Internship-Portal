@@ -1,4 +1,4 @@
-# FirstStep Internship Portal
+# Internship Portal
 
 A responsive internship board with a persistent SQLite database, an Express REST API, and a validated application flow. The browser app and API are served by the same Node.js process.
 
@@ -145,6 +145,3 @@ This is a same-origin app: deploy the Node service and its static frontend toget
 
 The service binds to the host-provided `PORT`. Use HTTPS at the deployment host and keep the admin token and database backups private. If deploying to a platform without a persistent local disk, migrate the database to a managed database before launch.
 
-## GitHub submission
-
-No GitHub repository or deployment account was present in the inspected project folder, so a submission URL cannot be created from this workspace alone. To prepare one: create an empty GitHub repository, then in this folder run `git init`, `git add .`, `git commit -m "Build internship portal"`, add the repository as `origin`, and push the branch. Keep `.env`, `node_modules`, and the SQLite database out of the commit. Share the resulting repository URL (and your preferred hosting provider) to continue with repository setup or deployment troubleshooting.
